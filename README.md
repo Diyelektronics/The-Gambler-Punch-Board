@@ -2,6 +2,9 @@
 
 **Created by DIY Elektronics**
 
+<img width="1280" height="720" alt="2026-11-28_15-12-55" src="https://github.com/user-attachments/assets/b03ecab9-eb69-4cea-9d98-a3e3bd50eea4" />
+
+
 A modern ESP32 recreation of the old-fashioned punch boards found in gas stations and general stores during the 1930s.
 
 This project brings the classic punch-board game to a 2.8-inch touchscreen display. Pick a numbered hole, try your luck, and keep playing until you find the jackpot!
